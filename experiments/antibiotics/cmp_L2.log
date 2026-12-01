@@ -1,0 +1,26 @@
+dose level 2: 218 measured combinations, single-measurement SD 14.50
+true best: ERY+DOX+TMP+FUS+STR -> growth 0.76
+published campaign: all 218 combinations measured
+
+budget method           | median rank  mean growth |  top-1  top-5  top-10  top-25
+--------------------------------------------------------------------------------------
+    12 MISBAR           |          19         9.95 |     0%    10%     28%     74%
+    12 random search    |          23        12.58 |     4%    15%     26%     51%
+    12 one-at-a-time    |          34        19.12 |     0%     4%     11%     36%
+    12 greedy forward   |         151        62.87 |     0%     0%      0%      0%
+
+    20 MISBAR           |          15         8.22 |     0%    16%     41%     79%
+    20 random search    |          14         8.51 |     5%    28%     42%     72%
+    20 one-at-a-time    |          34        19.12 |     0%     4%     11%     36%
+    20 greedy forward   |          52        26.12 |     0%     0%      0%      8%
+
+    30 MISBAR           |           7         6.51 |     0%    24%     57%     86%
+    30 random search    |          12         9.21 |     6%    34%     45%     68%
+    30 one-at-a-time    |          34        19.12 |     0%     4%     11%     36%
+    30 greedy forward   |          14         7.22 |     0%    10%     45%     84%
+
+    45 MISBAR           |           6         5.02 |     0%    36%     72%     92%
+    45 random search    |          12         7.44 |    12%    30%     44%     80%
+    45 one-at-a-time    |          34        19.12 |     0%     4%     11%     36%
+    45 greedy forward   |          14         7.22 |     0%    10%     45%     84%
+

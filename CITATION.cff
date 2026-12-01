@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: >-
+  MISBAR: a Bayesian designer for subset recovery from pooled graded
+  measurements, with four preconditions that decide where it applies
+message: If you use this software or its results, please cite it.
+type: software
+authors:
+  - given-names: Mashal
+    name-particle: Saleh
+    family-names: Alkhalifah
+    affiliation: >-
+      Institute of Smart Cities, King Abdulaziz City for Science and
+      Technology (KACST), Riyadh, Saudi Arabia
+    email: mkhalifah@kacst.gov.sa
+    orcid: https://orcid.org/0009-0007-7058-0345
+repository-code: https://github.com/mashal-alkhalifah/misbar
+license: MIT
+keywords:
+  - experimental design
+  - group testing
+  - combinatorial screening
+  - active learning
+  - drug combinations

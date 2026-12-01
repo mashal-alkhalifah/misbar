@@ -1,0 +1,26 @@
+dose level 3: 217 measured combinations, single-measurement SD 13.48
+true best: AMP+CPR+FOX+FUS+STR -> growth 2.23
+published campaign: all 217 combinations measured
+
+budget method           | median rank  mean growth |  top-1  top-5  top-10  top-25
+--------------------------------------------------------------------------------------
+    12 MISBAR           |           5        25.59 |    18%    46%     71%     86%
+    12 random search    |          16        39.78 |     4%    19%     40%     66%
+    12 one-at-a-time    |          22        45.13 |     6%    18%     28%     54%
+    12 greedy forward   |         128        81.88 |     0%     0%      0%      0%
+
+    20 MISBAR           |           3        19.41 |    35%    59%     81%     90%
+    20 random search    |          12        34.71 |    10%    28%     44%     76%
+    20 one-at-a-time    |          22        45.13 |     6%    18%     28%     54%
+    20 greedy forward   |          69        66.57 |     0%     0%      1%     15%
+
+    30 MISBAR           |           0        12.79 |    52%    74%     95%     98%
+    30 random search    |           5        27.52 |    12%    44%     65%     86%
+    30 one-at-a-time    |          22        45.13 |     6%    18%     28%     54%
+    30 greedy forward   |           4        23.05 |    18%    51%     80%     96%
+
+    45 MISBAR           |           0         8.42 |    70%    82%    100%    100%
+    45 random search    |           2        20.55 |    28%    61%     82%     90%
+    45 one-at-a-time    |          22        45.13 |     6%    18%     28%     54%
+    45 greedy forward   |           4        23.05 |    18%    51%     80%     96%
+
