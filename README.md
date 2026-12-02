@@ -46,7 +46,7 @@ before any experiment is scheduled:
 | --- | --- | --- |
 | **A1** | class sufficiency | does overlap explain what identity explains, **above a model of pool size**? |
 | **A2** | graded response | are class means monotone in overlap? |
-| **A4** | class resolvability | is the adjacent class gap larger than the measurement SD — **of repeating the whole experimental unit**, not of re-reading one? |
+| **A4** | class resolvability | is the **average class separation** — ladder range ÷ measurement SD ÷ number of gaps — above about 1? The SD is that of repeating the whole experimental unit, not of re-reading one. *(Corrected: an earlier form used the smallest gap; an ablation refuted it — see `SPEC.md` §2.)* |
 | **A5** | one-at-a-time bound | is the single-member step **below ~2 SD**? Above that, `n` naive measurements beat any designer. |
 
 Applied to four domains, three were rejected, each on a different test:
@@ -91,6 +91,7 @@ experiments/antibiotics/           the domain that passes
   a1_abx.py                        A1 against a size-model control
   misbar2.py                       designer: exact posterior, EIG, fused recommendation
   compare.py                       the benchmark and its baselines
+  ablation.py                      A5 confirmed by ablation; the A4 ablation that failed
 experiments/concrete/              the domain rejected on A5
 experiments/electrolyte/           the domain rejected on A4
 data/landscape_L{1,2,3}.pkl        the three measured landscapes, derived

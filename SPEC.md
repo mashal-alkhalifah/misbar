@@ -72,12 +72,28 @@ and a pool one element short gives a weak but non-zero signal of relative size `
 overlap, so that an over-large pool can read lower than a smaller one containing the
 same target elements.
 
-**A4 — resolvable classes.** The separation between adjacent class means must be
-large relative to the measurement's own standard deviation:
+**A4 — resolvable classes.** The class ladder must be resolvable against
+measurement noise. The statistic is the **average class separation**:
 
 ```
-| E[Y | c=j+1] − E[Y | c=j] |   >   measurement SD
+       range of the class ladder
+  ───────────────────────────────────────   >   ≈ 1
+   measurement SD  ×  number of class gaps
 ```
+
+*Corrected 2 December 2026.* An earlier form of this test used the **smallest**
+adjacent gap. An ablation on the antibiotic landscape (§13-c) refuted that form:
+tripling the measurement noise, which drove the smallest gap from 0.59 SD to
+0.19 SD, moved the designer's recommendation only from 10.0 to 12.4 growth
+points — intervals overlapping. The designer survives on the **dominant** gaps,
+and the smallest gap is often a thin tail class holding a handful of points.
+The ladder-wide statistic still rejects the electrolyte domain (0.56 per class)
+and still passes the antibiotic one (1.39–1.86 per class), so the correction
+changes no earlier verdict; it changes what the test is measuring.
+
+A4 in either form is a **screening statistic supported by the dynamic-range
+argument, not a threshold validated by ablation.** That ablation was attempted
+and failed, and the failure is recorded in §13-c rather than omitted.
 
 A1 can hold perfectly and MISBAR still fail, because a posterior cannot
 concentrate on distinctions the assay cannot resolve. This is a property of the
