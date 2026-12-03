@@ -94,6 +94,8 @@ experiments/antibiotics/           the domain that passes
   ablation.py                      A5 confirmed by ablation; the A4 ablation that failed
 experiments/concrete/              the domain rejected on A5
 experiments/electrolyte/           the domain rejected on A4
+figures/mkfig.py                   the paper's three figures, from committed
+                                   artefacts only
 data/landscape_L{1,2,3}.pkl        the three measured landscapes, derived
 ```
 
@@ -117,8 +119,14 @@ python3 a1_abx.py                      # A1 above a size model
 python3 compare.py 1                   # the benchmark, dose level 1
 ```
 
-The three landscapes are also committed under `data/`, so `a1_abx.py` and
-`compare.py` can be run without re-parsing.
+The three landscapes are also committed under `data/`, so `a1_abx.py`,
+`compare.py` and `ablation.py` can be run without re-parsing.
+
+**The figures.** `python3 figures/mkfig.py` rebuilds all three figures of the
+paper into `figures/out/`, using only what is committed here — the landscapes
+for the class ladder, the benchmark logs for the budget curves. It prints the
+A1 and A4 table as it goes, so the paper's 93 / 91 / 74 % and 1.52 / 1.86 /
+1.39 SD can be checked in one command.
 
 **Concrete (Section 4.3).** Download the UHPC mix-design dataset
 ([Mendeley Data 10.17632/czb7ww5pkz.2](https://data.mendeley.com/datasets/czb7ww5pkz/2),

@@ -1,5 +1,6 @@
 __pycache__/
 *.pyc
+figures/out/
 *.pkl
 !data/landscape_L*.pkl
 data.pdf
